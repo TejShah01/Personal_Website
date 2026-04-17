@@ -1,0 +1,9 @@
+name: "Tej's Website"
+navbar:
+  title: "About Me"
+  left:
+    - text: "Home"
+      href: index.html
+    - text: "About"
+      href: about.html
+output_dir: docs
