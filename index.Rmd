@@ -1,9 +1,22 @@
 ---
-title: "My Website"
+title: ""
 ---
 
-Hello, Website!
+<div class="home-hero">
 
-For more information about simple R Markdown websites, please read the documentation at https://bookdown.org/yihui/rmarkdown/rmarkdown-site.html.
+<div class="home-photo-section">
+<img src="images/pic2.JPG" class="home-photo">
+<h1 class="home-name">Tej Shah</h1>
+</div>
 
-Please also note that simple R Markdown sites are _not_ based on **blogdown**. They are probably good for websites with only a few Rmd documents. For larger-scale and more sophisticated websites (such as blogs), you may want to use **blogdown** instead: https://github.com/rstudio/blogdown.
+<div class="home-intro-card">
+<h2>Public Health | Data Science | Health Management</h2>
+<p>
+I am a recent MPH graduate from Emory University with training in Health Policy and Management, Data Science, and Mental Health. During my studies at Emory, I worked as a Clinical Research Coordinator on studies focused on brain and heart health.
+</p>
+<p>
+My interests include healthcare consulting, AI in healthcare, clinical research, and medicine.
+</p>
+</div>
+
+</div>

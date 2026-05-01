@@ -1,9 +1,28 @@
 name: "Tej's Website"
 navbar:
-  title: "About Me"
+  title: "Tej's Website"
   left:
-    - text: "Home"
-      href: index.html
-    - text: "About"
-      href: about.html
+  - text: Home
+    href: index.html
+    icon: fa-home
+  - text: About
+    href: about.html
+    icon: fa-book-open
+  - text: Projects
+    href: projects.html
+    icon: fa-computer
+  - text: Resume
+    href: files/Resume.pdf
+    icon: fa-paperclip
+  right:
+  - href: https://github.com/TejShah01
+    icon: fa-github
+  - href: mailto:daamboi@gmail.com
+    icon: fa-envelope
 output_dir: docs
+output:
+  html_document:
+    theme: yeti
+    css: style.css
+    includes: 
+      in_header: header.html

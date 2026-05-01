@@ -1,0 +1,35 @@
+---
+title: "My Projects"
+---
+
+<div class="row">
+
+<div class="col-sm-6">
+<div class="panel panel-default">
+<div class="panel-heading">
+<h3 class="panel-title">
+<a href="https://tejshah01.github.io/Paulding-FQHC-Rationale/" class="project-link">Paulding County FQHC Look-Alike Rationale</a>
+</h3>
+</div>
+<div class="panel-body">
+<p>This website was created as part of my capstone work proposing a Federally Qualified Health Center look-alike in Paulding County, Georgia. The website compares health outcomes in Paulding County to national averages and a severe benchmark to show why expanded access to primary care and supportive services is needed.</p>
+<p><a href="https://tejshah01.github.io/Paulding-FQHC-Rationale/" class="project-link-small">Click here to view project</a></p>
+</div>
+</div>
+</div>
+
+<div class="col-sm-6">
+<div class="panel panel-default">
+<div class="panel-heading">
+<h3 class="panel-title">
+<a href="https://github.com/TejShah01/DATA-550" class="project-link">Formula 1 Driver Analysis</a>
+</h3>
+</div>
+<div class="panel-body">
+<p>This DATA 550 project used more than 75 years of Formula 1 race data to explore what makes a driver successful and evaluate who could be considered the best F1 driver. The project emphasized reproducible research by using R, R Markdown, renv, Docker, GitHub, and automated workflows so the analysis could be recreated from the github link.</p>
+<p><a href="https://github.com/TejShah01/DATA-550" class="project-link-small">Click here to view project</a></p>
+</div>
+</div>
+</div>
+
+</div>

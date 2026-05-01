@@ -1,5 +1,13 @@
 ---
-title: "About This Website"
+title: "About Me"
 ---
 
-More about this website.
+<div class="about-card">
+
+I am a recent MPH graduate from Emory University’s Rollins School of Public Health, where I studied Health Policy and Management and earned certificates in Data Science and Mental Health. My interests sit at the intersection of healthcare strategy, clinical research, data-driven decision-making, and emerging technologies such as AI in healthcare.
+
+I am motivated by work that combines problem-solving with real-world impact. I enjoy breaking down complex problems, understanding the needs of different stakeholders, and finding practical solutions that can improve people’s lives. During my time at Emory, I worked as a Clinical Research Coordinator on studies related to brain and heart health, including research focused on older adults, cognitive health, lifestyle interventions, and health outcomes.
+
+Long term, I am interested in pursuing medicine and becoming a physician. I am also interested in healthcare consulting and innovation because they offer opportunities to solve challenging problems at a larger scale. My goal is to build a career where I can combine meaningful service, analytical thinking, and professional growth.
+
+</div>
